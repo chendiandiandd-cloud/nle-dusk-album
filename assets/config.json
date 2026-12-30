@@ -1,0 +1,61 @@
+{
+  "size": [
+    1280,
+    720
+  ],
+  "frames": 866,
+  "fps": 60,
+  "words": [
+    "it was like just before the sun goes to bed\ndown on the bayou. there was a\nmillion sparkles on the river.",
+    "A MOMENT IN THE EVENING\nTHE LAST LIGHT OF THE DAY\nA LITTLE TIME TO PAUSE\nAND LOOK\nAROUND US\nIN SILENCE\nTHE COLORS GROW SOFT\nAND STILL\nWE TAKE OUR TIME HERE",
+    "FAVORITE",
+    "OUR DAILY",
+    "A collection of quiet moments\nfrom the ordinary hours\nof a passing day.",
+    "it was like just before the sun goes to bed\ndown on the bayou. there was a\nmillion sparkles on the river."
+  ],
+  "name": "暮色来信",
+  "slug": "nle-dusk-album",
+  "qa": [
+    3,
+    119,
+    280,
+    469,
+    653,
+    831
+  ],
+  "slots": 26,
+  "keys": [
+    "inputs",
+    "audio",
+    "cycle",
+    "words"
+  ],
+  "decode": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+  ]
+}
